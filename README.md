@@ -1,17 +1,15 @@
-<!-- Save this as README.md in a public repo named exactly: Amanathussain205 -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,100:3B82F6&height=190&section=header&text=Amanat%20Hussain&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20Generative%20AI%20Developer&descSize=20&descAlignY=60" width="100%" alt="Amanat Hussain banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,100:3B82F6&height=190&section=header&text=Amanat%20Hussain&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Junior%20Generative%20AI%20Engineer&descSize=20&descAlignY=60" width="100%" alt="Amanat Hussain banner" />
 
 <div align="center">
 
 <a href="https://github.com/Amanathussain205">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Generative+AI+Intern+%40+Softrix+Technologies;Building+FastAPI+backends+%26+LLM+apps;BS+Artificial+Intelligence+%7C+Superior+University;Reliable+AI+%3D+Strong+Software+Engineering" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Junior+Generative+AI+Engineer+%40+Softrix+Technologies;Building+LLM+apps+with+LangChain+%26+RAG;BS+Artificial+Intelligence+%7C+Superior+University;Reliable+AI+%3D+Strong+Software+Engineering" alt="Typing intro" />
 </a>
 
 <br/>
 
 ![Location](https://img.shields.io/badge/Faisalabad%2C_Pakistan-0B1D3A?style=for-the-badge&logo=googlemaps&logoColor=60A5FA)
-![Role](https://img.shields.io/badge/Generative_AI_Intern-Softrix_Technologies-3B82F6?style=for-the-badge&logo=openai&logoColor=white)
+![Role](https://img.shields.io/badge/Junior_GenAI_Engineer-Softrix_Technologies-3B82F6?style=for-the-badge&logo=openai&logoColor=white)
 ![Education](https://img.shields.io/badge/BS_AI-Superior_University-0B1D3A?style=for-the-badge&logo=googlescholar&logoColor=60A5FA)
 
 </div>
@@ -20,11 +18,12 @@
 
 ## 👋 About Me
 
-I'm an **Artificial Intelligence undergraduate** and **Generative AI Intern at Softrix Technologies** (Faisalabad), focused on building reliable AI systems that pair **solid backend engineering** with modern **machine learning and LLM techniques**.
+I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and an **Artificial Intelligence undergraduate** at Superior University. I build LLM-powered applications that pair **solid backend engineering** with modern **Generative AI techniques**.
 
-- 🔭 Currently building **FastAPI** services with database persistence, authentication and authorization
-- 🧠 Exploring **prompt engineering, LLM workflows and RAG**
-- 👁️ Experienced with **Computer Vision** (OpenCV, Dlib) and **NLP**
+- 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
+- 📚 Building **RAG pipelines**: document loading, chunking, embeddings, vector stores and semantic retrieval
+- ⚙️ Shipping AI features through **FastAPI** backends with authentication and database persistence
+- 🧭 Next up: **LangGraph** and agentic AI workflows
 - 🌱 Learning in public and shipping projects along the way
 
 ---
@@ -37,7 +36,9 @@ I'm an **Artificial Intelligence undergraduate** and **Generative AI Intern at S
 
 <br/><br/>
 
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat-square)
@@ -49,52 +50,53 @@ I'm an **Artificial Intelligence undergraduate** and **Generative AI Intern at S
 | Area | Tools & Concepts |
 | :-- | :-- |
 | 🐍 **Languages** | Python, SQL, C++ |
-| 🤖 **AI / ML** | Machine Learning, Deep Learning, Computer Vision, NLP, Generative AI, LLM workflows |
-| ⚙️ **Backend** | FastAPI, REST APIs, CRUD, Authentication, Authorization, OAuth2, JWT |
-| 🧰 **Tools** | Git, GitHub, Streamlit, OpenCV, Dlib, PyTorch, TensorFlow, Keras, MediaPipe, NLTK |
-| 📐 **Foundations** | OOP, Linear Algebra, Calculus, Prompt Engineering, Debugging |
+| 🧠 **Generative AI** | LLMs, LangChain, RAG, Embeddings, Vector Stores, Semantic Search, Prompt & Context Engineering |
+| 🤖 **AI / ML** | Machine Learning, Deep Learning, Computer Vision, NLP |
+| ⚙️ **Backend** | FastAPI, REST APIs, CRUD, Authentication, Authorization, OAuth2, JWT, PostgreSQL |
+| 🧰 **Tools** | Git, GitHub, Streamlit, Claude Code, OpenCV, Dlib, PyTorch, TensorFlow, Keras, MediaPipe, NLTK |
+| 📐 **Foundations** | OOP, Linear Algebra, Calculus, Debugging, Testing (pytest) |
 
 ---
 
 ## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### 🐍 PyLumo: AI-Powered Python Tutor
-An interactive chatbot that helps users learn and practice Python through a conversational experience, with prompts designed for structured tutoring.
+### 🐍 [PyLumo: AI-Powered Python Tutor](https://github.com/Amanathussain205/PyLumo)
+A Streamlit tutoring app powered by Groq that teaches Python at the learner's level, with guided modes (learn, explain, debug, quiz, practice), adjustable temperature and response length, and rolling conversation memory that summarizes every 5 exchanges.
 
-`Python` `Streamlit` `LLM API` `Prompt Engineering`
+`Python` `Groq` `Streamlit` `Prompt & Context Engineering` `pytest`
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### ✅ ToDo REST API
+### ✅ [ToDo REST API](https://github.com/Amanathussain205/fast-api-todo-app)
 A FastAPI backend with CRUD endpoints, database persistence, user registration/login, password hashing, JWT/refresh tokens and role-based access.
 
-`FastAPI` `PostgreSQL` `OAuth2` `JWT`
+`FastAPI` `PostgreSQL` `Alembic` `OAuth2` `JWT`
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 👁️ Driver Safety Monitor
 A real-time computer vision pipeline that detects driver fatigue using facial landmarks and Eye Aspect Ratio (EAR), with an audio alert for prolonged eye closure and yawning.
 
 `OpenCV` `Dlib` `Computer Vision`
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🎙️ ZAVI: Voice Assistant
 A Python personal assistant with speech-to-text, text-to-speech and intent recognition for task management, information retrieval and system control.
 
 `Python` `STT` `TTS` `NLU`
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 > 📂 More work on my [repositories page](https://github.com/Amanathussain205?tab=repositories).
@@ -116,12 +118,14 @@ A Python personal assistant with speech-to-text, text-to-speech and intent recog
 
 ---
 
-## 🎯 Currently Focused On
+## 🎯 Learning Roadmap
 
 - [x] FastAPI authentication & authorization patterns
 - [x] Prompt engineering and structured LLM interaction
-- [ ] Retrieval-Augmented Generation (RAG) systems
-- [ ] AI-powered backend systems & applied AI research
+- [x] LangChain: chains, prompt templates, output parsers, memory
+- [x] Retrieval-Augmented Generation (RAG) fundamentals
+- [ ] LangGraph and agentic AI workflows
+- [ ] Advanced RAG: hybrid search, reranking and evaluation
 
 ---
 
