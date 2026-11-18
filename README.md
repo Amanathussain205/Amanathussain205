@@ -72,10 +72,10 @@ A Streamlit tutoring app powered by Groq that teaches Python at the learner's le
 </td>
 <td width="50%" valign="top">
 
-### ✅ [ToDo REST API](https://github.com/Amanathussain205/fast-api-todo-app)
-A FastAPI backend with CRUD endpoints, database persistence, user registration/login, password hashing, JWT/refresh tokens and role-based access.
+### ✅ [FastAPI ToDo App](https://github.com/Amanathussain205/fast-api-todo-app)
+A todo app with a FastAPI REST backend: CRUD endpoints, priorities and timestamps, PostgreSQL persistence via SQLAlchemy, file attachments, and a Streamlit frontend that talks to the API.
 
-`FastAPI` `PostgreSQL` `Alembic` `OAuth2` `JWT`
+`FastAPI` `PostgreSQL` `SQLAlchemy` `Streamlit` `REST API`
 
 </td>
 </tr>
