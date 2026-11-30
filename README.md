@@ -71,15 +71,15 @@ A multi-agent framework for team-personalized AI assistants. Each team (Developm
 <td width="50%" valign="top">
 
 ### 🐍 [PyLumo: AI-Powered Python Tutor](https://github.com/Amanathussain205/PyLumo)
-A Streamlit tutoring app powered by Groq that teaches Python at the learner's level, with guided modes (learn, explain, debug, quiz, practice), adjustable temperature and response length, and rolling conversation memory that summarizes every 5 exchanges.
+A Streamlit tutoring app powered by the Google Gemini API that teaches Python at the learner's level, with guided modes (learn, explain, debug, quiz, practice), adjustable temperature and response length, and rolling conversation memory that summarizes every 5 exchanges.
 
-`Python` `Groq` `Streamlit` `Prompt & Context Engineering` `pytest`
+`Python` `Gemini API` `Streamlit` `Prompt & Context Engineering` `pytest`
 
 </td>
 <td width="50%" valign="top">
 
-### ✅ [FastAPI ToDo App](https://github.com/Amanathussain205/fast-api-todo-app)
-A todo app with a FastAPI REST backend: CRUD endpoints, priorities and timestamps, PostgreSQL persistence via SQLAlchemy, file attachments, and a Streamlit frontend that talks to the API.
+### ✅ [TaskFlow: Full-Stack Task Manager](https://github.com/Amanathussain205/fast-api-todo-app)
+A task management app with a FastAPI REST backend: CRUD endpoints, priorities and timestamps, PostgreSQL persistence via SQLAlchemy, file attachments, and a Streamlit frontend that talks to the API.
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `Streamlit` `REST API`
 
