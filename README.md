@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/Amanathussain205">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Junior+Generative+AI+Engineer+%40+Softrix+Technologies;Building+LLM+apps+with+LangChain+%26+RAG;BS+Artificial+Intelligence+%7C+Superior+University;Reliable+AI+%3D+Strong+Software+Engineering" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Junior+Generative+AI+Engineer+%40+Softrix+Technologies;Building+LLM+apps+with+LangChain+%26+RAG;Final+Year+Project%3A+TeamMind+Multi-Agent+System;BS+Artificial+Intelligence+%7C+Superior+University;Reliable+AI+%3D+Strong+Software+Engineering" alt="Typing intro" />
 </a>
 
 <br/>
@@ -23,6 +23,7 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 - 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
 - 📚 Building **RAG pipelines**: document loading, chunking, embeddings, vector stores and semantic retrieval
 - ⚙️ Shipping AI features through **FastAPI** backends with authentication and database persistence
+- 🤖 Building **[TeamMind](https://github.com/Amanathussain205/TEAMMIND)**, my final year project: a multi-agent system where each team gets its own AI assistant built from its own documents
 - 🧭 Next up: **LangGraph** and agentic AI workflows
 - 🌱 Learning in public and shipping projects along the way
 
@@ -60,6 +61,11 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 
 ## 🚀 Featured Projects
 
+### 🧠 [TeamMind: Team-Personalized Multi-Agent System](https://github.com/Amanathussain205/TEAMMIND) ⭐ Final Year Project
+A multi-agent framework for team-personalized AI assistants. Each team (Development, Sales, Social Media) gets its own agent built from its own documents, with team data isolated in code: team-scoped retrieval, JWT-authenticated FastAPI endpoints, and answers with sources and fallbacks. It ships with baselines (generic LLM and RAG-only) and an evaluation setup with a visible dev set, a hidden test set and prompt-injection test documents, and is growing into LangGraph team agents with a supervisor and a security layer.
+
+`Python` `LangChain` `LangGraph` `RAG` `ChromaDB` `FastAPI` `JWT` `pytest` `LLM Evaluation`
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -76,24 +82,6 @@ A Streamlit tutoring app powered by Groq that teaches Python at the learner's le
 A todo app with a FastAPI REST backend: CRUD endpoints, priorities and timestamps, PostgreSQL persistence via SQLAlchemy, file attachments, and a Streamlit frontend that talks to the API.
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `Streamlit` `REST API`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 👁️ Driver Safety Monitor
-A real-time computer vision pipeline that detects driver fatigue using facial landmarks and Eye Aspect Ratio (EAR), with an audio alert for prolonged eye closure and yawning.
-
-`OpenCV` `Dlib` `Computer Vision`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎙️ ZAVI: Voice Assistant
-A Python personal assistant with speech-to-text, text-to-speech and intent recognition for task management, information retrieval and system control.
-
-`Python` `STT` `TTS` `NLU`
 
 </td>
 </tr>
@@ -134,7 +122,7 @@ A Python personal assistant with speech-to-text, text-to-speech and intent recog
 <div align="center">
 
 <a href="https://www.linkedin.com/in/amanat-hussain-9726923b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:amanathussain463@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:amanathussain205@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/Amanathussain205"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
