@@ -22,6 +22,7 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 
 - 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
 - 📚 Building **RAG pipelines**: document loading, chunking, embeddings, vector stores and semantic retrieval
+- 🧠 Building **[Second Brain](https://github.com/Amanathussain205/second-brain)**: a personal RAG knowledge base with local embeddings, idempotent indexing and cited, grounded answers
 - ⚙️ Shipping AI features through **FastAPI** backends with authentication and database persistence
 - 💼 Built the **[Stuck Invoice Assistant](https://github.com/Amanathussain205/softrix-stuck-invoices)** at Softrix: a full-stack TypeScript QuickBooks ↔ SAP Ariba connector, live on Vercel
 - 🤖 Building **[TeamMind](https://github.com/Amanathussain205/TEAMMIND)**, my final year project: a multi-agent system where each team gets its own AI assistant built from its own documents
@@ -41,6 +42,8 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square)
 ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
@@ -77,6 +80,11 @@ A multi-agent framework for team-personalized AI assistants. Each team (Developm
 Finds overdue B2B invoices in QuickBooks, gathers evidence from the supplier's Gmail and SAP Ariba, and diagnoses why each invoice is stuck (rejected, missing W-9, pending approval, disputed and more). A rules engine runs first and an LLM steps in only when the rules aren't sure, with its quotes checked against the real evidence. It then prepares a fix with a ready-to-send buyer email, acts only after the supplier approves, and follows up daily until the invoice is paid.
 
 `TypeScript` `Next.js` `Express` `PostgreSQL` `Drizzle ORM` `OAuth 2.0` `QuickBooks API` `Gmail API` `LLM` `Vercel`
+
+### 📚 [Second Brain: Personal Knowledge Base with RAG](https://github.com/Amanathussain205/second-brain) 🚧 In progress
+Ask questions about your own notes and get answers grounded only in them, with numbered citations to the exact file and section, plus an honest "not in your notes" fallback. Notes are split by Markdown headings, embedded locally with Ollama and stored in Chroma using stable chunk IDs, so re-indexing never duplicates or leaves stale chunks. The prompt treats retrieved text as data to guard against prompt injection. Next: hybrid search, reranking and evaluation with RAGAS.
+
+`Python` `LangChain` `RAG` `Ollama` `ChromaDB` `Groq` `pydantic-settings`
 
 <table>
 <tr>
@@ -125,6 +133,7 @@ Finds overdue B2B invoices in QuickBooks, gathers evidence from the supplier's G
 - [x] LangChain: chains, prompt templates, output parsers, memory
 - [x] Retrieval-Augmented Generation (RAG) fundamentals
 - [x] Full-stack TypeScript: Next.js, Express and PostgreSQL, deployed on Vercel
+- [x] RAG ingestion engineering: header-aware chunking, idempotent vector indexing, grounded answers with citations
 - [ ] LangGraph and agentic AI workflows
 - [ ] Advanced RAG: hybrid search, reranking and evaluation
 
