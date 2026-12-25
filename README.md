@@ -45,7 +45,6 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
-![Gemini](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square)
 ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
 ![Neon](https://img.shields.io/badge/Neon_Postgres-00E599?style=flat-square&logoColor=black)
