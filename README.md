@@ -22,7 +22,8 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 
 - 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
 - 📚 Building **RAG pipelines**: document loading, chunking, embeddings, vector stores and semantic retrieval
-- 🧠 Building **[Second Brain](https://github.com/Amanathussain205/second-brain)**: a personal RAG knowledge base with local embeddings, idempotent indexing and cited, grounded answers
+- 🔎 Going deeper with **advanced retrieval**: hybrid search (BM25 + vector search with reciprocal rank fusion), reranking, parent-document retrieval, multi-query retrieval and contextual compression
+- 🧠 Building **[Second Brain](https://github.com/Amanathussain205/second-brain)**: an AI assistant for your own documents, with hybrid search, cross-encoder reranking and citations checked in code
 - ⚙️ Shipping AI features through **FastAPI** backends with authentication and database persistence
 - 💼 Built the **[Stuck Invoice Assistant](https://github.com/Amanathussain205/softrix-stuck-invoices)** at Softrix: a full-stack TypeScript QuickBooks ↔ SAP Ariba connector, live on Vercel
 - 🤖 Building **[TeamMind](https://github.com/Amanathussain205/TEAMMIND)**, my final year project: a multi-agent system where each team gets its own AI assistant built from its own documents
@@ -58,7 +59,7 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 | Area | Tools & Concepts |
 | :-- | :-- |
 | 🐍 **Languages** | Python, TypeScript, JavaScript, SQL, C++ |
-| 🧠 **Generative AI** | LLMs, LangChain, RAG, Embeddings, Vector Stores, Semantic Search, Prompt & Context Engineering |
+| 🧠 **Generative AI** | LLMs, LangChain, RAG, Embeddings, Vector Stores, Semantic Search, Hybrid Search (BM25), Reranking, Prompt & Context Engineering |
 | 🤖 **AI / ML** | Machine Learning, Deep Learning, Computer Vision, NLP |
 | ⚙️ **Backend** | FastAPI, Node.js, Express, REST APIs, CRUD, Authentication, Authorization, OAuth2, JWT |
 | 🗄️ **Databases** | PostgreSQL, Neon, SQLAlchemy, Drizzle ORM |
@@ -72,19 +73,21 @@ I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and
 ## 🚀 Featured Projects
 
 ### 🧠 [TeamMind: Team-Personalized Multi-Agent System](https://github.com/Amanathussain205/TEAMMIND) ⭐ Final Year Project
-A multi-agent framework for team-personalized AI assistants. Each team (Development, Sales, Social Media) gets its own agent built from its own documents, with team data isolated in code: team-scoped retrieval, JWT-authenticated FastAPI endpoints, and answers with sources and fallbacks. It ships with baselines (generic LLM and RAG-only) and an evaluation setup with a visible dev set, a hidden test set and prompt-injection test documents, and is growing into LangGraph team agents with a supervisor and a security layer.
+A multi-agent framework for team-personalized AI assistants. Each team (Development, Sales, Social Media) gets its own agent built from its own documents, with team data isolated in code: team-scoped retrieval, JWT-authenticated FastAPI endpoints, and answers with sources and fallbacks. Retrieval combines hybrid search (BM25 + vector, merged with reciprocal rank fusion), LLM reranking and parent-document retrieval. It ships with baselines (generic LLM and RAG-only) and an evaluation setup with a visible dev set, a hidden test set and prompt-injection test documents, and is growing into LangGraph team agents with a supervisor and a security layer.
 
-`Python` `LangChain` `LangGraph` `RAG` `ChromaDB` `FastAPI` `JWT` `pytest` `LLM Evaluation`
+`Python` `LangChain` `LangGraph` `RAG` `Hybrid Search` `Reranking` `ChromaDB` `FastAPI` `JWT` `pytest` `LLM Evaluation`
 
 ### 💼 [Stuck Invoice Assistant: QuickBooks ↔ SAP Ariba Connector](https://github.com/Amanathussain205/softrix-stuck-invoices) 🏢 Softrix Internship · [Live demo](https://softrix-stuck-invoices.vercel.app)
 Finds overdue B2B invoices in QuickBooks, gathers evidence from the supplier's Gmail and SAP Ariba, and diagnoses why each invoice is stuck (rejected, missing W-9, pending approval, disputed and more). A rules engine runs first and an LLM steps in only when the rules aren't sure, with its quotes checked against the real evidence. It then prepares a fix with a ready-to-send buyer email, acts only after the supplier approves, and follows up daily until the invoice is paid.
 
 `TypeScript` `Next.js` `Express` `PostgreSQL` `Drizzle ORM` `OAuth 2.0` `QuickBooks API` `Gmail API` `LLM` `Vercel`
 
-### 📚 [Second Brain: Personal Knowledge Base with RAG](https://github.com/Amanathussain205/second-brain) 🚧 In progress
-Ask questions about your own notes and get answers grounded only in them, with numbered citations to the exact file and section, plus an honest "not in your notes" fallback. Notes are split by Markdown headings, embedded locally with Ollama and stored in Chroma using stable chunk IDs, so re-indexing never duplicates or leaves stale chunks. The prompt treats retrieved text as data to guard against prompt injection. Next: hybrid search, reranking and evaluation with RAGAS.
+### 📚 [Second Brain: AI Knowledge Assistant with Advanced RAG](https://github.com/Amanathussain205/second-brain) 🚧 In active development
+Chat with your own documents, and check the source behind every answer. Second Brain answers questions from your notes, PDFs and Word files with citations to the exact section or page, and says so when they don't cover something. Vector search and BM25 are merged with reciprocal rank fusion, then reordered by a cross-encoder running on CPU. Citations are checked in code, and retrieved text is treated as data to guard against prompt injection. It also handles chat memory, whole-document summaries, calculations and charts.
 
-`Python` `LangChain` `RAG` `Ollama` `ChromaDB` `Groq` `pydantic-settings`
+📈 **Measured result:** on my own 24-question test set, the right section ranked first **88%** of the time with hybrid search and reranking, up from **67%** with vector search alone.
+
+`Python` `LangChain` `RAG` `Hybrid Search` `BM25` `Reranking` `ONNX Runtime` `ChromaDB` `Ollama` `Groq` `Streamlit`
 
 <table>
 <tr>
@@ -134,8 +137,9 @@ Ask questions about your own notes and get answers grounded only in them, with n
 - [x] Retrieval-Augmented Generation (RAG) fundamentals
 - [x] Full-stack TypeScript: Next.js, Express and PostgreSQL, deployed on Vercel
 - [x] RAG ingestion engineering: header-aware chunking, idempotent vector indexing, grounded answers with citations
+- [x] Advanced RAG: hybrid search, reranking and measured retrieval quality
+- [ ] Answer evaluation with RAGAS
 - [ ] LangGraph and agentic AI workflows
-- [ ] Advanced RAG: hybrid search, reranking and evaluation
 
 ---
 
