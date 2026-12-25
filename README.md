@@ -76,7 +76,7 @@ A multi-agent framework for team-personalized AI assistants. Each team (Developm
 
 `Python` `LangChain` `LangGraph` `RAG` `Hybrid Search` `Reranking` `ChromaDB` `FastAPI` `JWT` `pytest` `LLM Evaluation`
 
-### 💼 [Stuck Invoice Assistant: QuickBooks ↔ SAP Ariba Connector](https://github.com/Amanathussain205/softrix-stuck-invoices) 🏢 Softrix Internship · [Live demo](https://softrix-stuck-invoices.vercel.app)
+### 💼 [Stuck Invoice Assistant: QuickBooks ↔ SAP Ariba Connector](https://github.com/Amanathussain205/softrix-stuck-invoices) 🏢 Softrix Technologies · [Live demo](https://softrix-stuck-invoices.vercel.app)
 Finds overdue B2B invoices in QuickBooks, gathers evidence from the supplier's Gmail and SAP Ariba, and diagnoses why each invoice is stuck (rejected, missing W-9, pending approval, disputed and more). A rules engine runs first and an LLM steps in only when the rules aren't sure, with its quotes checked against the real evidence. It then prepares a fix with a ready-to-send buyer email, acts only after the supplier approves, and follows up daily until the invoice is paid.
 
 `TypeScript` `Next.js` `Express` `PostgreSQL` `Drizzle ORM` `OAuth 2.0` `QuickBooks API` `Gmail API` `LLM` `Vercel`
