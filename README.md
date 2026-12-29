@@ -1,15 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,100:3B82F6&height=190&section=header&text=Amanat%20Hussain&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Junior%20Generative%20AI%20Engineer&descSize=20&descAlignY=60" width="100%" alt="Amanat Hussain banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,100:3B82F6&height=190&section=header&text=Amanat%20Hussain&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Generative%20AI%20Developer&descSize=20&descAlignY=60" width="100%" alt="Amanat Hussain banner" />
 
 <div align="center">
 
 <a href="https://github.com/Amanathussain205">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Junior+Generative+AI+Engineer+%40+Softrix+Technologies;Building+LLM+apps+with+LangChain+%26+RAG;TeamMind+is+live%3A+secure+RAG+for+teams;Shipped+a+QuickBooks+%E2%86%94+SAP+Ariba+connector;BS+Artificial+Intelligence+%7C+Superior+University;Reliable+AI+%3D+Strong+Software+Engineering" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Generative+AI+Developer;Building+LLM+apps+with+LangChain+%26+RAG;TeamMind+is+live%3A+secure+RAG+for+teams;Shipped+a+QuickBooks+%E2%86%94+SAP+Ariba+connector;BS+Artificial+Intelligence+%7C+Superior+University;Reliable+AI+%3D+Strong+Software+Engineering" alt="Typing intro" />
 </a>
 
 <br/>
 
 ![Location](https://img.shields.io/badge/Faisalabad%2C_Pakistan-0B1D3A?style=for-the-badge&logo=googlemaps&logoColor=60A5FA)
-![Role](https://img.shields.io/badge/Junior_GenAI_Engineer-Softrix_Technologies-3B82F6?style=for-the-badge&logo=openai&logoColor=white)
+![Role](https://img.shields.io/badge/Generative_AI_Developer-RAG_%26_LLM_Apps-3B82F6?style=for-the-badge&logo=openai&logoColor=white)
 ![Education](https://img.shields.io/badge/BS_AI-Superior_University-0B1D3A?style=for-the-badge&logo=googlescholar&logoColor=60A5FA)
 
 </div>
@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and an **Artificial Intelligence undergraduate** at Superior University. At Softrix I built an invoice assistant that uses an LLM only when its rules aren't sure, and checks the LLM's quotes against real evidence. Alongside that role and my degree, I design, build and measure my own **RAG applications**, pairing **solid backend engineering** with modern **Generative AI techniques**.
+I'm a **Generative AI Developer** and an **Artificial Intelligence undergraduate** at Superior University. At **Softrix Technologies** (Faisalabad) I built an invoice assistant that uses an LLM only when its rules aren't sure, and checks the LLM's quotes against real evidence. Alongside that, I design, build and measure my own **RAG applications**, pairing **solid backend engineering** with modern **Generative AI techniques**.
 
 - 🚀 Deployed **[TeamMind](https://teammind-five.vercel.app)**, my final year project: a live RAG application where each team gets its own AI assistant, answering only from that team's documents
 - 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
