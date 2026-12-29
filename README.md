@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and an **Artificial Intelligence undergraduate** at Superior University. I build LLM-powered applications that pair **solid backend engineering** with modern **Generative AI techniques**.
+I'm a **Junior Generative AI Engineer at Softrix Technologies** (Faisalabad) and an **Artificial Intelligence undergraduate** at Superior University. At Softrix I built an invoice assistant that uses an LLM only when its rules aren't sure, and checks the LLM's quotes against real evidence. Alongside that role and my degree, I design, build and measure my own **RAG applications**, pairing **solid backend engineering** with modern **Generative AI techniques**.
 
 - 🚀 Deployed **[TeamMind](https://teammind-five.vercel.app)**, my final year project: a live RAG application where each team gets its own AI assistant, answering only from that team's documents
 - 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
