@@ -108,7 +108,7 @@ Finds overdue B2B invoices in QuickBooks, gathers evidence from the supplier's G
 <td width="50%" valign="top">
 
 ### ✅ [TaskFlow: Full-Stack Task Manager](https://github.com/Amanathussain205/fast-api-todo-app)
-[Live demo](https://fast-api-todo-app-topaz.vercel.app) · A task manager with a FastAPI REST backend: CRUD endpoints, file attachments, PostgreSQL via SQLAlchemy, and accounts with bcrypt-hashed passwords, JWT, Google sign-in and email password reset. Each user sees only their own tasks.
+[Live demo](https://fast-api-todo-app-topaz.vercel.app/app/) · A task manager with a FastAPI REST backend: CRUD endpoints, file attachments, PostgreSQL via SQLAlchemy, and accounts with bcrypt-hashed passwords, JWT, Google sign-in and email password reset. Each user sees only their own tasks.
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `JWT` `Streamlit` `REST API`
 
