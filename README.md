@@ -24,7 +24,6 @@ I'm a **Generative AI Developer** and an **Artificial Intelligence undergraduate
 - 🔗 Building LLM apps with **LangChain**: prompt templates, LCEL chains, output parsers, structured outputs and memory
 - 📚 Building **RAG pipelines**: document loading, chunking, embeddings, vector stores and semantic retrieval
 - 🔎 Going deeper with **advanced retrieval**: hybrid search (BM25 + vector search with reciprocal rank fusion), reranking, parent-document retrieval, multi-query retrieval and contextual compression
-- 🧠 Building **[Second Brain](https://github.com/Amanathussain205/second-brain)**: an AI assistant for your own documents, with hybrid search, cross-encoder reranking, citations checked in code and a briefing that spots conflicts between notes
 - ⚙️ Shipping AI features through **FastAPI** backends with authentication and database persistence
 - 💼 Built the **[Stuck Invoice Assistant](https://github.com/Amanathussain205/softrix-stuck-invoices)** at Softrix: a full-stack TypeScript QuickBooks ↔ SAP Ariba connector, live on Vercel
 - 🧭 Next up: **LangGraph** agents and a supervisor on top of TeamMind
@@ -95,13 +94,6 @@ Most company chatbots put everyone's documents in one pile. TeamMind gives each 
 Finds overdue B2B invoices in QuickBooks, gathers evidence from the supplier's Gmail and SAP Ariba, and diagnoses why each invoice is stuck (rejected, missing W-9, pending approval, disputed and more). A rules engine runs first and an LLM steps in only when the rules aren't sure, with its quotes checked against the real evidence. It then prepares a fix with a ready-to-send buyer email, acts only after the supplier approves, and follows up daily until the invoice is paid.
 
 `TypeScript` `Next.js` `Express` `PostgreSQL` `Drizzle ORM` `OAuth 2.0` `QuickBooks API` `Gmail API` `LLM` `Vercel`
-
-### 📚 [Second Brain: AI Knowledge Assistant with Advanced RAG](https://github.com/Amanathussain205/second-brain) 🚧 In active development
-Chat with your own documents, and check the source behind every answer. Second Brain answers questions from your notes, PDFs and Word files with citations to the exact section or page, and says so when they don't cover something. Vector search and BM25 are merged with reciprocal rank fusion, then reordered by a cross-encoder running on CPU. Citations are checked in code and open the real PDF page with the proof highlighted. A briefing flags notes that contradict each other, and a deep-search mode plans several searches for harder questions, in English or Urdu.
-
-📈 **Measured result:** on my own 24-question test set, the right section ranked first **92%** of the time with hybrid search and reranking, up from **67%** with vector search alone.
-
-`Python` `LangChain` `RAG` `Hybrid Search` `BM25` `Reranking` `ONNX Runtime` `ChromaDB` `Ollama` `Groq` `Streamlit`
 
 <table>
 <tr>
